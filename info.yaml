@@ -2,7 +2,7 @@
 project:
   title:        "8-bit CPU"
   author:       "Bjorn Lim"
-  discord:      ""
+  discord:      "bjxrnn"
   description:  "Tiny 8-bit CPU: 4 registers, 16 byte program memory loaded through the input pins, 16 instructions"
   language:     "Verilog"
   clock_hz:     0
