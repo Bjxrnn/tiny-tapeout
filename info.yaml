@@ -7,7 +7,7 @@ project:
   language:     "Verilog"
   clock_hz:     0
 
-  tiles: "1x1"
+  tiles: "2x1"
 
   top_module:  "tt_um_bjornlim_cpu8"
 
